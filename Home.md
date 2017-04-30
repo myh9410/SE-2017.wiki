@@ -6,7 +6,7 @@
 ![](https://github.com/myh9410/SE-2017/blob/master/write.png)
 
 * Memo에서 작성한 노트를 보여줌.
-![](https://github.com/myh9410/SE-2017/blob/master/memo.png)
+![](https://github.com/myh9410/SE-2017/blob/master/memotest.png)
 
 ## 2. 달력 보여줌.
 * Calendars에서 달력을 보여줌.
