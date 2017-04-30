@@ -3,7 +3,7 @@
 ## 1. 노트 작성, 저장.
 
 * WriteMemo에서 노트 작성하는 화면 보여줌.
-* ![작성한 메모를 Memo tab에서 보여줌](![](https://github.com/myh9410/SE-2017/blob/master/memo.png))
+* ![](https://github.com/myh9410/SE-2017/blob/master/memo.png)
 
 ## 2. 달력 보여줌.
 * Calendars에서 달력을 보여줌.
