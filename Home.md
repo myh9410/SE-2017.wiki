@@ -10,10 +10,10 @@
 
 ## 2. 달력 보여줌.
 * Calendars에서 달력을 보여줌.
-
+![](https://github.com/myh9410/SE-2017/blob/master/calendar.png)
 ## 3. 현재 시각 보여줌.
 * Show Time에서 현재 시각을 보여줌.
-![](https://github.com/myh9410/SE-2017/blob/master/showtime.png)
+![](https://github.com/myh9410/SE-2017/blob/master/time.png)
 
 
 # 지원 하려 했던 기능
