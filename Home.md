@@ -20,7 +20,7 @@
 ![](https://github.com/myh9410/SE-2017/blob/master/electron_main.png)
 ![](https://github.com/myh9410/SE-2017/blob/master/electron_package.png)
 ### 배포 가능 하도록 파일화.
-
+![](https://github.com/myh9410/SE-2017/blob/master/baepo.png)
 
 # 지원하려 했던 기능
 
