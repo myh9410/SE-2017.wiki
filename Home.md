@@ -16,7 +16,9 @@
 ![](https://github.com/myh9410/SE-2017/blob/master/time.png)
 
 ## 4.electron을 통한 패키징.
-
+![](https://github.com/myh9410/SE-2017/blob/master/electron_act.png)
+![](https://github.com/myh9410/SE-2017/blob/master/electron_main.png)
+![](https://github.com/myh9410/SE-2017/blob/master/electron_package.png)
 
 # 지원 하려 했던 기능
 
