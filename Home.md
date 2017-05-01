@@ -19,8 +19,10 @@
 ![](https://github.com/myh9410/SE-2017/blob/master/electron_act.png)
 ![](https://github.com/myh9410/SE-2017/blob/master/electron_main.png)
 ![](https://github.com/myh9410/SE-2017/blob/master/electron_package.png)
+### 배포 가능 하도록 파일화.
 
-# 지원 하려 했던 기능
+
+# 지원하려 했던 기능
 
 1. 노트 수정, 삭제, 검색
 
