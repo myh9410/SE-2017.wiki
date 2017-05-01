@@ -15,6 +15,8 @@
 * Show Time에서 현재 시각을 보여줌.
 ![](https://github.com/myh9410/SE-2017/blob/master/time.png)
 
+## 4.electron을 통한 패키징.
+
 
 # 지원 하려 했던 기능
 
